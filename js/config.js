@@ -12,5 +12,5 @@
 window.SUPABASE_CONFIG = {
   url: "https://zyoilcwntxgsyguhksoq.supabase.co",
 
-  anonKey: "sb_publishable_hIrCpgho94TdcLFY_7tCBw_rME7e_TnE",
+  anonKey: "sb_publishable_hIrCpgho94TdcLFY_7tCBw_rME7e_Tn",
 };
